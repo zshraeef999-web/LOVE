@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>عيدك مبارك حبيبتي ❤️</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(to bottom, #ff4d6d, #ff99ac);
+  color: white;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 40px;
+  font-size: 40px;
+}
+
+p {
+  width: 80%;
+  margin: auto;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.heart {
+  position: absolute;
+  color: #fff;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% {transform: translateY(100vh);}
+  100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>عيدك مبارك يا حبيبتي ❤️</h1>
+
+<p>
+حبيبتي الغالية،<br><br>
+كل عام وأنتِ الخير كله في حياتي، وكل عيد وأنا أحبك أكثر من قبل.<br>
+وجودك هو أجمل هدية بحياتي، وابتسامتك هي سعادتي الحقيقية.<br><br>
+وأنا أسمع أغنية "جوا الروح" أحسها تحكي عنك وعن حبك اللي ساكن بقلبي.<br><br>
+أحبك للأبد ❤️
+</p>
+
+<br><br>
+
+<iframe width="300" height="200"
+src="https://www.youtube.com/embed/0Hf2n5GZs7Y"
+frameborder="0" allowfullscreen>
+</iframe>
+
+<script>
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 20 + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
